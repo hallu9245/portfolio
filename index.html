@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hallu Hsu — Marketing Portfolio</title>
+<meta name="description" content="Hallu Hsu, USC Marshall MS Marketing Analytics. Livestream commerce analytics at Shopee, programmatic media at GroupM, and a 1st-place go-to-market case.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hallu9245.github.io/portfolio/">
+<meta property="og:title" content="Hallu Hsu — Marketing Portfolio">
+<meta property="og:description" content="Marketing analytics · Livestream commerce · Performance media. Shopee, GroupM, USC Marshall.">
+<meta property="og:image" content="https://hallu9245.github.io/portfolio/img/me.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -28,7 +35,7 @@ nav .logo{font-family:Montserrat;font-weight:800;font-size:18px;text-decoration:
 nav ul{display:flex;gap:28px;list-style:none}
 nav ul a{text-decoration:none;font-size:14px;font-weight:500;color:var(--muted)}
 nav ul a:hover{color:var(--ink)}
-@media(max-width:640px){nav ul{gap:16px}nav ul li:nth-child(n+4){display:none}}
+@media(max-width:640px){nav ul{gap:14px}nav ul li:nth-child(2),nav ul li:nth-child(3){display:none}}
 
 /* hero */
 .hero{padding:88px 0 64px}
@@ -533,7 +540,7 @@ function closeCase(){modal.classList.remove('open');document.body.style.overflow
 function openResume(){
   sheet.innerHTML=`<button class="close" aria-label="Close">×</button>
    <div class="eyebrow">Résumé</div><h2>Hallu (Ching Tang) Hsu</h2>
-   <div class="links" style="margin:10px 0 18px"><a href="Resume_Hallu_Hsu.pdf" target="_blank" rel="noopener">Open PDF ↗</a></div>
+   <div class="links" style="margin:10px 0 18px"><a href="Resume_Hallu_Hsu.pdf" target="_blank" rel="noopener">Open PDF ↗</a><a href="Resume_Hallu_Hsu.pdf" download>Download PDF ↓</a></div>
    <img src="img/resume.jpg" alt="Résumé of Hallu Hsu" style="width:100%;border:1px solid var(--line);border-radius:10px;background:#fff">`;
   modal.classList.add('open'); document.body.style.overflow='hidden';
 }
