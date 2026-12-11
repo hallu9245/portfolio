@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hallu9245.github.io/portfolio/">
 <meta property="og:title" content="Hallu Hsu — Marketing Portfolio">
-<meta property="og:description" content="Marketing analytics · Livestream commerce · Performance media. Shopee, GroupM, USC Marshall.">
+<meta property="og:description" content="Marketing analytics · Growth marketing · Livestream commerce. Shopee, GroupM, USC Marshall.">
 <meta property="og:image" content="https://hallu9245.github.io/portfolio/img/me.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -98,6 +98,15 @@ section{padding:72px 0}
 .card p{font-size:14px;color:var(--muted)}
 .card .more{margin-top:auto;padding-top:10px;font-size:13px;font-weight:600}
 
+/* more work list */
+.more-list{border-top:1px solid var(--line)}
+.row{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:170px 1fr 1.4fr 60px;gap:18px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.row:hover{background:var(--paper)}
+.row-org{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.row-title{font-weight:700;font-family:Montserrat;font-size:16px}
+.row-blurb{font-size:14px;color:var(--muted)}
+.row-go{font-size:13px;font-weight:600;text-align:right}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:4px}.row-go{text-align:left}}
 /* typographic covers */
 .cover{aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:space-between;padding:22px;color:#fff;position:relative;overflow:hidden}
 .cover .big{font-family:Montserrat;font-weight:800;font-size:44px;line-height:1;letter-spacing:-.02em}
@@ -222,9 +231,9 @@ footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
 
 <header class="hero" id="top"><div class="wrap">
   <div class="hero-grid"><div>
-  <div class="eyebrow">Marketing analytics · Livestream commerce · Performance media</div>
+  <div class="eyebrow">Marketing analytics · Growth marketing · Livestream commerce</div>
   <h1>Hallu Hsu</h1>
-  <p class="lede">Marketing analytics graduate student at USC with experience in e-commerce and digital advertising. Previously worked at Shopee and GroupM, transforming consumer and campaign data into growth strategies. Passionate about consumer insights, brand strategy, and data-driven marketing.</p>
+  <p class="lede">Marketing analytics graduate student at USC with experience in e-commerce and digital advertising. At Shopee and GroupM, I turned livestream and campaign data into decisions that grew sales and cut acquisition costs.</p>
   <div class="btns">
     <a class="btn primary" href="#work">See my work</a>
     <a class="btn" href="#contact">Get in touch</a>
@@ -293,9 +302,28 @@ footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
     </div>
   </div>
 
-  <div style="height:40px"></div>
-  <div class="filters" id="filters"></div>
-  <div class="grid" id="grid"></div>
+  <div class="featured" role="button" tabindex="0" data-open="groupm" style="margin-top:22px;background:#06C755;color:#fff">
+    <div>
+      <div class="eyebrow" style="color:#E6FFE9">Featured · GroupM · LINE LAP</div>
+      <h3>Finding the audience that converts</h3>
+      <p style="color:#E6FFE9">The client bet on retargeting, but that pool was too small to drive sign-ups for its wine-tasting events. I moved bids to interest-based audiences, which held far more potential customers.</p>
+      <div class="results" style="margin-top:20px">
+        <div style="background:rgba(0,0,0,.14)"><b>×9</b><span style="color:#E6FFE9">conversion rate</span></div>
+        <div style="background:rgba(0,0,0,.14)"><b>−65%</b><span style="color:#E6FFE9">cost per acquisition</span></div>
+        <div style="background:rgba(0,0,0,.14)"><b>57</b><span style="color:#E6FFE9">days in market</span></div>
+      </div>
+      <div class="chips">
+        <span class="chip">Audience targeting</span><span class="chip">Bid optimization</span><span class="chip">A/B testing</span><span class="chip">LINE LAP</span>
+      </div>
+    </div>
+    <div class="flow">
+      <div style="border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:#fff url('img/t-groupm-full.jpg') center/cover"></div>
+      <div class="step" style="background:rgba(0,0,0,.14);border-color:rgba(255,255,255,.3)"><span class="n" style="color:#fff">→</span><div><b>Open the case study</b><small style="color:#E6FFE9">Context, strategy, results and what I learned</small></div></div>
+    </div>
+  </div>
+
+  <div class="sec-head" style="margin-top:64px;margin-bottom:14px"><h2 style="font-size:clamp(24px,3vw,32px)">More work</h2><p>Agency, PR and student marketing projects.</p></div>
+  <div class="more-list" id="grid"></div>
 </div></section>
 
 <section id="experience" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
@@ -328,8 +356,8 @@ footer{padding:40px 0;text-align:center;color:var(--muted);font-size:13px}
 <section id="skills"><div class="wrap">
   <div class="sec-head"><h2>Skills</h2></div>
   <div class="skills">
-    <div class="skillbox"><h3>Analytics &amp; media</h3>
-      <span class="chip">DV360</span><span class="chip">LINE LAP</span><span class="chip">Excel</span><span class="chip">Google Sheets automation</span><span class="chip">A/B testing</span><span class="chip">AI optimization tools</span></div>
+    <div class="skillbox"><h3>Analytics &amp; ad platforms</h3>
+      <span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">A/B testing</span><span class="chip">Google Sheets automation</span><span class="chip">DV360</span><span class="chip">The Trade Desk</span><span class="chip">LINE LAP</span><span class="chip">AI optimization tools</span></div>
     <div class="skillbox"><h3>Marketing &amp; research</h3>
       <span class="chip">Livestream commerce</span><span class="chip">KOL evaluation</span><span class="chip">User interviews</span><span class="chip">Surveys</span><span class="chip">Go-to-market strategy</span></div>
     <div class="skillbox"><h3>Creative, PR &amp; languages</h3>
@@ -366,8 +394,10 @@ const P = [
   made:"An AI-assisted Google Sheets tracker with automated formulas for livestream revenue and KPIs, plus a post-show data review for every show.",
   impact:"Faster optimization across 6 campaigns, contributing to 20% sales growth. Individual brand shows reached up to 51× GMV compared with the brand's own livestreams.",
   body:`
-   <h5>The project</h5><p>Shopee's top-performing livestream sellers (MCNs) host live shows on a brand's behalf. Brands get instant livestream sales without building their own team: pre-show planning, a host and assistant on air, and a data review after the show.</p>
-   <h5>My part: the numbers behind every show</h5>
+   <h5>Context</h5><p>Many sellers on Shopee wanted to sell through livestreams but didn't have the know-how, a host or a large audience to make it work.</p>
+   <h5>Goal</h5><p>Help these sellers succeed at livestream selling on the platform.</p>
+   <h5>Strategy</h5><p>Pair them with Shopee's top livestream sellers (MCNs), who have years of livestream experience. The MCN hosts shows on the seller's behalf: pre-show planning, a host and assistant on air, and a data review after the show. My job was to measure every show so both partners could see what was working.</p>
+   <h5>Execution: the numbers behind every show</h5>
    <ul>
     <li><b>Built the tracker</b> — an AI-assisted Google Sheets workflow with automated formulas that pulled each show's revenue and key metrics into one view.</li>
     <li><b>Benchmarked each show</b> — compared orders, GMV, viewers, interactions and new followers against the brand's own livestreams and normal daily sales.</li>
@@ -391,7 +421,8 @@ const P = [
     <div><b>14×</b><span>LA NEW · orders in one show · +2,000 followers</span></div>
     <div><b>13×</b><span>TATA · sales in one show · peak 6K concurrent viewers</span></div>
    </div>
-   <h5>What the data showed</h5><p>The strongest shows paired in-stock hero products with spend-and-save discounts and limited gifts. These offers shortened the decision and raised basket size.</p>`,
+   <h5>What the data showed</h5><p>The strongest shows paired in-stock hero products with spend-and-save discounts and limited gifts. These offers shortened the decision and raised basket size.</p>
+   <h5>Takeaways</h5><p>A partnership program only works when each side's role is clear. The most important lesson was defining what the platform does, how much each partner commits, and how to balance profit and benefit so both the seller and the MCN want to keep going.</p>`,
   note:"Confidential project: pricing, commission terms, store-level revenue and internal dashboards are left out. Results are shown as multipliers. I'm happy to walk through the analysis in an interview.",
   imgs:["s09-2","s09-1","s09-3","s12-3","s10-2","s11-2","s12-2","s13-6"], links:[]},
 
@@ -402,7 +433,9 @@ const P = [
   impact:"127 verified USC sign-ups during testing, 84% said they'd use it daily or weekly, and we won 1st place.",
   body:`
    <a class="cta" href="https://high-five-usc.netlify.app" target="_blank" rel="noopener">Try the Pocket Pilot prototype ↗</a>
-   <h5>The insight</h5><p>Students' three biggest money pains each got their own feature. 52% spend most on restaurants and takeout, so we built <b>Free Radar</b>, a live map of freebies on campus. 32% don't know how much they've spent until it's too late, so we built <b>The Weekly Cap</b> with group challenges. 40% say money apps don't help them save toward goals, so we built <b>Fluo Rewards</b> and crew perks.</p>
+   <h5>Context</h5><p>Fluo, a fintech startup, wanted to pilot its app with students on campus. The competition brief was to design a go-to-market plan that would get USC students using it.</p>
+   <h5>Goal</h5><p>Get real USC students to sign up, and show that they would keep using the app.</p>
+   <h5>Strategy: build around students' real money pains</h5><p>Students' three biggest money pains each got their own feature. 52% spend most on restaurants and takeout, so we built <b>Free Radar</b>, a live map of freebies on campus. 32% don't know how much they've spent until it's too late, so we built <b>The Weekly Cap</b> with group challenges. 40% say money apps don't help them save toward goals, so we built <b>Fluo Rewards</b> and crew perks.</p>
    <h5>We changed the plan after testing</h5><p>Our first bundle followed Fluo's examples: rent, credit and bills. Students ranked Grow (64%), Control (56%) and Maximize (56%) highest, so we rebuilt the bundle around those three.</p>
    <h5>Campus test results</h5>
    <div class="results">
@@ -412,17 +445,27 @@ const P = [
     <div><b>56%</b><span>preferred the "go out every weekend" message</span></div>
    </div>
    <h5>Slides</h5>
-   <div class="deck" data-slides='["fluo-01","fluo-02","fluo-03","fluo-04","fluo-05","fluo-06","fluo-07","fluo-08","fluo-09","fluo-10"]'><img src="img/fluo-01.jpg" alt="Pocket Pilot slide"><button class="prev" aria-label="Previous slide">‹</button><button class="next" aria-label="Next slide">›</button><span class="count">1 / 10</span></div>`,
+   <div class="deck" data-slides='["fluo-01","fluo-02","fluo-03","fluo-04","fluo-05","fluo-06","fluo-07","fluo-08","fluo-09","fluo-10"]'><img src="img/fluo-01.jpg" alt="Pocket Pilot slide"><button class="prev" aria-label="Previous slide">‹</button><button class="next" aria-label="Next slide">›</button><span class="count">1 / 10</span></div>
+   <h5>Takeaways</h5><p>Consumer insight has to come first. The interviews showed me angles I hadn't thought of, and they're the reason we threw out our first bundle and rebuilt it around what students actually wanted.</p>`,
   note:"Limitations we flagged: the sample skews toward Marshall students, the results measure stated intent rather than behavior, and reach (230) was estimated.",
   imgs:["usc-1","usc-2"], links:[["Prototype","https://high-five-usc.netlify.app"]]},
- {id:"groupm", cat:"Performance & data", org:"GroupM", title:"Optimizing programmatic ads on LINE LAP",
+ {id:"groupm", hidden:true, cat:"Performance & data", org:"GroupM", title:"Finding the audience that converts on LINE LAP",
   thumb:"t-groupm",
-  blurb:"Tuning a 57-day LINE LAP campaign for a spirits brand: 9× conversion rate, 65% lower CPA.",
-  meta:"GroupM · Programmatic Executive · Dec 2024 – Jan 2025 campaign",
-  role:"Monitored delivery, analyzed performance data and adjusted targeting and bids.",
-  made:"The campaign optimizations, plus a LINE LAP Excellence Playbook summarizing what worked.",
-  impact:"Conversion rate up almost 9× in the LINE LAP environment; CPA down about 65%.",
-  body:`<h5>Results</h5><div class="results"><div><b>×9</b><span>conversion rate</span></div><div><b>−65%</b><span>cost per acquisition</span></div><div><b>57</b><span>days in market</span></div></div>
+  blurb:"Re-targeting a 57-day LINE LAP campaign for a wine-tasting event: 9× conversion rate, 65% lower CPA.",
+  meta:"GroupM · Programmatic Executive · 57-day campaign, Dec 2024 – Jan 2025",
+  role:"Monitored delivery, analyzed audience performance, and moved targeting and bids to the segment that converted.",
+  made:"The audience and bid optimizations, plus a LINE LAP Excellence Playbook summarizing what worked.",
+  impact:"Conversion rate up almost 9× and cost per acquisition down about 65%.",
+  body:`
+   <h5>Context</h5><p>A wine and spirits client ran a 57-day campaign on LINE LAP (LINE's ad platform) to promote its wine-tasting events.</p>
+   <h5>Goal</h5><p>More conversions: more potential customers signing up for the tasting event.</p>
+   <h5>Strategy</h5><p>The client expected its retargeting (RT) segment, people who already knew the brand, to be the most valuable audience. The data showed the RT pool was too small: there weren't enough people in it to deliver the conversions the client wanted. So I tested whether a broader interest-based audience could find new customers who were just as likely to convert.</p>
+   <h5>Execution</h5><ul>
+    <li>Compared delivery and conversion by audience segment and flagged the RT pool size as the bottleneck.</li>
+    <li>Shifted bids from the RT segment to interest groups.</li>
+    <li>Kept monitoring and adjusting through the 1.5-month flight as the interest groups proved to hold more potential customers.</li></ul>
+   <h5>Results</h5><div class="results"><div><b>×9</b><span>conversion rate</span></div><div><b>−65%</b><span>cost per acquisition</span></div><div><b>57</b><span>days in market</span></div></div>
+   <h5>Takeaways</h5><p>The audience that looks best on paper isn't always the one that scales. Consumer segments change over time and differ for every client, so I now test audiences with A/B tests and research the client's customers before locking in targeting.</p>
    <h5>Also at GroupM</h5><p>I joined a cross-department pitch training on McDonald's with directors from other teams, and we presented the pitch to the whole company.</p>`,
   imgs:["t-groupm-full","i-024"], links:[["LINE LAP Excellence Playbook","https://docs.google.com/presentation/d/1mbbIQZUQGPr5Sx975GdqK7atnbKMDYEC/edit?usp=sharing&ouid=102999453384034925625&rtpof=true&sd=true"]]},
 
@@ -507,21 +550,14 @@ const P = [
   impact:"Gave students a low-stress way to engage with the exhibition.",
   body:"", imgs:["i-002","i-003"], links:[["Art Salon proposal","https://drive.google.com/file/d/1kek3OxBJgICL4Sb4_4gMAD9d4v_lpm9N/view?usp=drive_link"],["Open-air film proposal","https://drive.google.com/file/d/1WcCDVqPXlsToGSPE-bAHunxOQ1OemL5L/view?usp=drive_link"]]},
 ];
-const CATS=["All",...new Set(P.filter(p=>!p.hidden).map(p=>p.cat))];
 const img = id => `img/${id}.jpg`;
-let cur="All";
-function renderFilters(){
-  document.getElementById('filters').innerHTML=CATS.map(c=>`<button class="${c===cur?'on':''}" data-c="${c}">${c}</button>`).join('');
-}
 function renderGrid(){
-  document.getElementById('grid').innerHTML=P.filter(p=>!p.hidden&&(cur==="All"||p.cat===cur)).map(p=>`
-   <button class="card" data-open="${p.id}">
-     ${p.cover?`<div class="cover" style="background:${p.cover.bg}"><div class="tag">${p.cover.tag}</div><div><div class="big">${p.cover.big}</div><div class="sub">${p.cover.sub}</div></div></div>`:`<div class="thumb" style="background-image:url('${img(p.thumb)}')"></div>`}
-     <div class="body"><div class="org">${p.org}</div><h3>${p.title}</h3><p>${p.blurb}</p><div class="more">View project →</div></div>
+  document.getElementById('grid').innerHTML=P.filter(p=>!p.hidden).map(p=>`
+   <button class="row" data-open="${p.id}">
+     <span class="row-org">${p.org}</span><span class="row-title">${p.title}</span><span class="row-blurb">${p.blurb}</span><span class="row-go">View →</span>
    </button>`).join('');
 }
-document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;renderFilters();renderGrid();});
-renderFilters();renderGrid();
+renderGrid();
 
 const modal=document.getElementById('modal'), sheet=document.getElementById('sheet');
 function openCase(id){
